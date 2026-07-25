@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luther Lantei | Frontend Developer Portfolio</title>
+    <!-- Google Fonts Integration (Manual Improvement: Swapped default fonts for premium typography) -->
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Modern CSS Variables for easy color theme customization */
+      :root {
+        --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+        --accent-primary: #6366f1; /* Indigo */
+        --accent-secondary: #a855f7; /* Purple */
+        --text-main: #f8fafc;
+        --text-muted: #94a3b8;
+        --font-display: "Sora", sans-serif;
+        --font-body: "Plus Jakarta Sans", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background: var(--bg-gradient);
+        color: var(--text-main);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow-x: hidden;
+      }
+
+      /* Hero Header Container Setup */
+      .hero-section {
+        width: 100%;
+        max-width: 1200px;
+        padding: 40px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 90vh;
+      }
+
+      .hero-content {
+        text-align: center;
+        max-width: 750px;
+        z-index: 10;
+      }
+
+      /* Badge/Label styling */
+      .profile-badge {
+        background: rgba(99, 102, 241, 0.15);
+        border: 1px solid rgba(99, 102, 241, 0.3);
+        color: #c7d2fe;
+        padding: 8px 16px;
+        border-radius: 9999px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        display: inline-block;
+        margin-bottom: 24px;
+      }
+
+      /* Name Heading */
+      h1 {
+        font-family: var(--font-display);
+        font-size: clamp(2.5rem, 6vw, 4.5rem);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-bottom: 16px;
+        background: linear-gradient(to right, #ffffff, #cbd5e1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Subtitle & Frontend Goals */
+      .subtitle {
+        font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+        color: #a5b4fc;
+        font-weight: 500;
+        margin-bottom: 20px;
+      }
+
+      .description {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        color: var(--text-muted);
+        margin-bottom: 40px;
+        /* Manual Improvement: Increased tracking/letter-spacing for cleaner screen readability */
+        letter-spacing: 0.015em;
+      }
+
+      /* Main Action Button */
+      .cta-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(
+          135deg,
+          var(--accent-primary) 0%,
+          var(--accent-secondary) 100%
+        );
+        color: #ffffff;
+        font-family: var(--font-body);
+        font-size: 1.05rem;
+        font-weight: 600;
+        text-decoration: none;
+        padding: 16px 36px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px -5px rgba(99, 102, 241, 0.6);
+        filter: brightness(1.1);
+      }
+
+      .cta-button:active {
+        transform: translateY(-1px);
+      }
+
+      /* Subtle ambient design accents generated via background elements */
+      .glow-sphere {
+        position: absolute;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(
+          circle,
+          rgba(99, 102, 241, 0.15) 0%,
+          rgba(0, 0, 0, 0) 70%
+        );
+        top: 20%;
+        left: 10%;
+        z-index: 1;
+        pointer-events: none;
+      }
+
+      @media (max-width: 640px) {
+        .hero-section {
+          padding: 20px 16px;
+        }
+        .description {
+          margin-bottom: 32px;
+        }
+        .cta-button {
+          width: 100%;
+          padding: 14px 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Decorative Glow Element -->
+    <div class="glow-sphere"></div>
+
+    <!-- MAIN HERO SECTION -->
+    <main class="hero-section">
+      <div class="hero-content">
+        <span class="profile-badge">Frontend Portfolio</span>
+        <h1>Luther Lantei</h1>
+        <div class="subtitle">
+          Building Responsive, High-Vibe Web Experiences
+        </div>
+
+        <p class="description">
+          Passionate about clean code, interactive layouts, and modern design
+          tokens. My primary goal as a frontend developer is to bridge the gap
+          between abstract creative visual concepts and scalable, highly
+          interactive, accessible web applications.
+        </p>
+
+        <a href="#projects" class="cta-button">View My Projects</a>
+      </div>
+    </main>
+  </body>
+</html>
